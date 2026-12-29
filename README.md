@@ -2,3 +2,4 @@
 made for sus (dzun owner)
 hello dzun community :)
 not for comertical
+thanks iasp for textures
